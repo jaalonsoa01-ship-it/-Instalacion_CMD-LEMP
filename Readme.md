@@ -337,7 +337,11 @@ vagrant provision
 
 ## Análisis de WPScan
 
+
+
 ## Imagenes, screencast y explicación
+
+
 
 ## Bibliografía
 - Documentación oficial de Vagrant: https://www.vagrantup.com/docs
