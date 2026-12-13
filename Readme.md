@@ -339,9 +339,9 @@ vagrant provision
 
 
 
-## Imagenes, screencast y explicación
+## Screencast y explicación
 
-
+[Vagrantfile](https://github.com/jaalonsoa01-ship-it/-Instalacion_CMD-LEMP/blob/720dcaa5f9912d1ec64980e8dd0b3ea3d9fe5403/Vagrantfile)
 
 ## Bibliografía
 - Documentación oficial de Vagrant: https://www.vagrantup.com/docs
