@@ -1,6 +1,6 @@
 # Instalación de CMS en pila LEMP  
 ## Indice
-1. Introducción(#Introducción)
+1. Introducción (#Introducción)
 2. Scripts
 3. Explicación de WPScan
 4. Imagenes y explicación
