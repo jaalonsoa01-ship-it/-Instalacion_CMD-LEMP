@@ -337,10 +337,24 @@ vagrant provision
 
 ## Análisis de WPScan
 
+Las medidas aplicadas en security.sh mitigan riesgos que WPScan no detecta directamente (editor de ficheros, fuerza bruta, versión de Nginx), mientras que los hallazgos que WPScan sí detecta siguen presentes, de ahí el hecho que ambas parecen iguales a simple vista, pero muestran cambios, que se pueden definir en la siguiente tabla:
 
+| Hallazgo | Riesgo | Medida aplicada | Resultado después |
+|---|---|---|---|
+| `readme.html` accesible | Bajo | Borrado en `security.sh` | Sigue accesible |
+| Versión de WordPress visible en RSS | Medio | `remove_action('wp_head','wp_generator')` | Sigue visible en `<generator>` del feed |
+| XML-RPC habilitado | Medio-alto | No aplicada | Persiste |
+| WP-Cron externo accesible | Bajo-medio | No aplicada | Persiste |
+| Enumeración de usuarios vía REST API (`joaquin_admin`) | Medio | No aplicada | Persiste |
+| Editor de archivos accesible desde el panel | Alto | `DISALLOW_FILE_EDIT` en `wp-config.php` | Editor desaparecido |
+| Fuerza bruta sin límite | Alto | Plugin *Limit Login Attempts Reloaded* | Bloqueo tras 3 intentos |
+| Versión de Nginx expuesta | Bajo | `server_tokens off;` | Cabecera sin versión |
+| `license.txt` accesible | Muy bajo | Borrado en `security.sh` | Ya no es accesible |
+
+La edición de ficheros desde el panel, los intentos de inicio de sesión sin límite, la exposición de la versión de Nginx y el acceso a license.txt son asegurados, mientras que el resto de errores no son modificados.
 
 ## Screencast y explicación
-[img/IloveMP4_Screencast-Lemp-Solamaquina.mp4](https://github.com/jaalonsoa01-ship-it/-Instalacion_CMD-LEMP/blob/main/img/IloveMP4_Screencast-Lemp-Solamaquina.mp4)
+[Screencast](https://github.com/jaalonsoa01-ship-it/-Instalacion_CMD-LEMP/blob/main/img/IloveMP4_Screencast-Lemp-Solamaquina.mp4)
 
 Aquí esta el Screencast con los procesos pedidos, si se diera el caso de que no se pudiera ver, intente verlo como RAW
 
