@@ -340,8 +340,9 @@ vagrant provision
 
 
 ## Screencast y explicación
+[img/IloveMP4_Screencast-Lemp-Solamaquina.mp4](https://github.com/jaalonsoa01-ship-it/-Instalacion_CMD-LEMP/blob/main/img/IloveMP4_Screencast-Lemp-Solamaquina.mp4)
 
-[Vagrantfile](https://github.com/jaalonsoa01-ship-it/-Instalacion_CMD-LEMP/blob/720dcaa5f9912d1ec64980e8dd0b3ea3d9fe5403/Vagrantfile)
+Aquí esta el Screencast con los procesos pedidos, si se diera el caso de que no se pudiera ver, intente verlo como RAW
 
 ## Bibliografía
 - Documentación oficial de Vagrant: https://www.vagrantup.com/docs
